@@ -1,0 +1,1308 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>دعوة خطوبة سلمى و كريم | Salma &amp; Karim Engagement</title>
+
+  <!-- Google Fonts: Amiri, Cairo, Cinzel, Cormorant Garamond -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@300;400;500;600;700&family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS CDN & Lucide Icons CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    :root {
+      --velvet-obsidian: #0B090C;
+      --velvet-plum: #151019;
+      --liquid-gold: #E2BE7F;
+      --gold-deep: #B88B4A;
+      --gold-shimmer: #F9E5B8;
+      --champagne-ink: #F5EFE6;
+      --muted-silk: #B6ABA0;
+      --rose-ember: #C98A92;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+      background-color: var(--velvet-obsidian);
+      color: var(--champagne-ink);
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+      background-color: var(--velvet-obsidian);
+      color: var(--champagne-ink);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Typography Helpers */
+    .font-ar-display { font-family: 'Amiri', Georgia, serif; }
+    .font-ar-sans { font-family: 'Cairo', sans-serif; }
+    .font-en-display { font-family: 'Cormorant Garamond', Georgia, serif; }
+    .font-en-crest { font-family: 'Cinzel', Georgia, serif; }
+
+    /* Atmospheric Velvet Background */
+    .velvet-backdrop {
+      background:
+        radial-gradient(circle at 18% 15%, rgba(201, 138, 146, 0.14) 0%, transparent 45%),
+        radial-gradient(circle at 82% 28%, rgba(226, 190, 127, 0.13) 0%, transparent 48%),
+        radial-gradient(circle at 50% 85%, rgba(184, 139, 74, 0.12) 0%, transparent 55%),
+        linear-gradient(180deg, #09070B 0%, #120E16 50%, #09070B 100%);
+    }
+
+    /* Metallic Liquid Gold Text */
+    .gold-foil-text {
+      background: linear-gradient(
+        125deg,
+        #B88B4A 0%,
+        #F9E5B8 32%,
+        #E2BE7F 55%,
+        #FFF3D6 74%,
+        #B88B4A 100%
+      );
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    /* Glassmorphic Velvet Card */
+    .velvet-glass-panel {
+      background: linear-gradient(
+        155deg,
+        rgba(30, 23, 35, 0.86) 0%,
+        rgba(16, 12, 20, 0.94) 100%
+      );
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(226, 190, 127, 0.25);
+      box-shadow:
+        0 28px 70px -15px rgba(0, 0, 0, 0.78),
+        inset 0 1px 0 rgba(249, 229, 184, 0.18);
+    }
+
+    /* Architectural Arch Shape */
+    .arch-frame {
+      border-top-left-radius: 999px;
+      border-top-right-radius: 999px;
+      border-bottom-left-radius: 2rem;
+      border-bottom-right-radius: 2rem;
+    }
+
+    /* 3D Embossed Wax Seal */
+    .wax-seal-btn {
+      background: radial-gradient(circle at 32% 30%, #F9E5B8 0%, #D9AE66 38%, #9C7133 82%, #6E4D1E 100%);
+      box-shadow:
+        0 16px 38px rgba(0, 0, 0, 0.65),
+        0 0 0 6px rgba(226, 190, 127, 0.14),
+        inset 0 2px 5px rgba(255, 255, 255, 0.65),
+        inset 0 -4px 8px rgba(66, 44, 14, 0.7);
+      transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.4s ease;
+    }
+
+    .wax-seal-btn:hover {
+      transform: scale(1.07);
+      box-shadow:
+        0 20px 46px rgba(226, 190, 127, 0.35),
+        0 0 0 10px rgba(226, 190, 127, 0.22),
+        inset 0 2px 6px rgba(255, 255, 255, 0.8);
+    }
+
+    .wax-seal-btn:active {
+      transform: scale(0.95);
+    }
+
+    /* Liquid Gold Action Button */
+    .btn-liquid-gold {
+      background: linear-gradient(135deg, #E2BE7F 0%, #B88B4A 100%);
+      color: #120E16;
+      font-weight: 700;
+      box-shadow: 0 12px 30px -6px rgba(226, 190, 127, 0.38);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .btn-liquid-gold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 18px 36px -6px rgba(226, 190, 127, 0.54);
+    }
+
+    /* Velvet Outline Button */
+    .btn-velvet-outline {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(226, 190, 127, 0.36);
+      color: #F5EFE6;
+      transition: all 0.3s ease;
+    }
+
+    .btn-velvet-outline:hover {
+      background: rgba(226, 190, 127, 0.12);
+      border-color: #E2BE7F;
+      transform: translateY(-2px);
+    }
+
+    @keyframes orbitSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    @keyframes orbitReverse {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+
+    @keyframes sealPulse {
+      0%, 100% { box-shadow: 0 16px 38px rgba(0,0,0,0.65), 0 0 0 4px rgba(226,190,127,0.16); }
+      50% { box-shadow: 0 20px 48px rgba(226,190,127,0.28), 0 0 0 14px rgba(226,190,127,0.06); }
+    }
+
+    .animate-orbit-slow { animation: orbitSlow 38s linear infinite; }
+    .animate-orbit-reverse { animation: orbitReverse 52s linear infinite; }
+    .animate-seal-pulse { animation: sealPulse 3.2s ease-in-out infinite; }
+
+    .reveal-block {
+      opacity: 0;
+      transform: translateY(26px);
+      transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal-block.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .animate-orbit-slow,
+      .animate-orbit-reverse,
+      .animate-seal-pulse {
+        animation: none !important;
+      }
+      .reveal-block {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="velvet-backdrop min-h-screen selection:bg-[#E2BE7F]/30 selection:text-[#F9E5B8]">
+
+  <!-- Floating Gold Dust Particle Canvas -->
+  <canvas id="gold-dust-canvas" class="pointer-events-none fixed inset-0 z-0 w-full h-full"></canvas>
+
+  <!-- Sacred Geometry & Celestial Rings -->
+  <div class="pointer-events-none fixed inset-0 z-0 overflow-hidden" aria-hidden="true">
+    <svg viewBox="0 0 600 600" class="absolute -top-36 -right-36 w-[28rem] h-[28rem] sm:w-[40rem] sm:h-[40rem] opacity-[0.14] animate-orbit-slow">
+      <circle cx="300" cy="300" r="240" fill="none" stroke="#E2BE7F" stroke-width="0.8" stroke-dasharray="4 8" />
+      <circle cx="300" cy="300" r="190" fill="none" stroke="#E2BE7F" stroke-width="0.6" />
+      <polygon points="300,60 508,180 508,420 300,540 92,420 92,180" fill="none" stroke="#E2BE7F" stroke-width="0.6" />
+      <polygon points="300,90 482,390 118,390" fill="none" stroke="#C98A92" stroke-width="0.6" />
+    </svg>
+    <svg viewBox="0 0 500 500" class="absolute -bottom-40 -left-40 w-[26rem] h-[26rem] sm:w-[36rem] sm:h-[36rem] opacity-[0.12] animate-orbit-reverse">
+      <circle cx="250" cy="250" r="200" fill="none" stroke="#E2BE7F" stroke-width="0.8" stroke-dasharray="2 10" />
+      <circle cx="250" cy="250" r="150" fill="none" stroke="#C98A92" stroke-width="0.7" />
+    </svg>
+  </div>
+
+  <!-- =========================================================================
+       1. FULL-SCREEN VELVET CURTAIN OPENING GATE WITH 3D GOLD WAX SEAL
+       ========================================================================= -->
+  <div id="opening-gate" class="fixed inset-0 z-50 flex items-center justify-center overflow-hidden">
+    <!-- Top Curtain -->
+    <div
+      id="curtain-top"
+      class="absolute inset-x-0 top-0 h-1/2 transition-transform duration-1000 ease-[cubic-bezier(0.76,0,0.24,1)] border-b border-[#E2BE7F]/30"
+      style="background: linear-gradient(180deg, #09070B 0%, #16101B 100%);"
+    >
+      <div class="h-full flex flex-col items-center justify-end pb-14 px-6 text-center">
+        <p id="gate-eyebrow" class="text-sm tracking-wide text-[#E2BE7F] mb-3 font-ar-sans">
+          دعوة خاصة لحفل خطوبة
+        </p>
+        <h1 id="gate-couple-names" class="gold-foil-text text-5xl sm:text-7xl leading-tight font-ar-display font-bold">
+          سلمى &amp; كريم
+        </h1>
+      </div>
+    </div>
+
+    <!-- Bottom Curtain -->
+    <div
+      id="curtain-bottom"
+      class="absolute inset-x-0 bottom-0 h-1/2 transition-transform duration-1000 ease-[cubic-bezier(0.76,0,0.24,1)] border-t border-[#E2BE7F]/30"
+      style="background: linear-gradient(0deg, #09070B 0%, #16101B 100%);"
+    >
+      <div class="h-full flex flex-col items-center justify-start pt-16 px-6 text-center">
+        <p id="gate-prompt" class="text-xs sm:text-sm text-[#B6ABA0] mb-2 font-ar-sans">
+          اضغط على الختم الذهبي لفتح الدعوة
+        </p>
+        <p id="gate-date" class="text-base sm:text-lg text-[#E2BE7F]/90 font-ar-display"></p>
+      </div>
+    </div>
+
+    <!-- Language Toggle on Gate -->
+    <div id="gate-lang-wrap" class="absolute top-5 right-5 z-30 transition-opacity duration-500">
+      <button
+        type="button"
+        onclick="toggleLanguage()"
+        class="flex items-center gap-2 px-4 py-2 rounded-full bg-[#18131C]/90 border border-[#E2BE7F]/35 text-xs text-[#F5EFE6] hover:border-[#E2BE7F] transition-colors cursor-pointer"
+      >
+        <i data-lucide="globe" class="w-3.5 h-3.5 text-[#E2BE7F]"></i>
+        <span class="lang-toggle-label font-ar-sans">English</span>
+      </button>
+    </div>
+
+    <!-- Central 3D Embossed Gold Wax Seal Button -->
+    <div id="wax-seal-wrapper" class="relative z-20 transition-all duration-700">
+      <button
+        type="button"
+        id="wax-seal-btn"
+        onclick="unlockInvitation()"
+        aria-label="Open Invitation"
+        class="wax-seal-btn animate-seal-pulse w-28 h-28 sm:w-32 sm:h-32 rounded-full flex flex-col items-center justify-center cursor-pointer border-2 border-[#FFF3D6]/60"
+      >
+        <div class="w-22 h-22 sm:w-24 sm:h-24 rounded-full border border-[#4A3210]/45 flex flex-col items-center justify-center">
+          <span id="seal-monogram" class="text-xl sm:text-2xl font-bold text-[#2B1C08] tracking-widest font-ar-display">
+            س &amp; ك
+          </span>
+          <i data-lucide="sparkles" class="w-3.5 h-3.5 text-[#4A3210] mt-1"></i>
+        </div>
+      </button>
+    </div>
+  </div>
+
+  <!-- Top Floating Language Bar (Shown after Gate Opens) -->
+  <header id="main-header" class="hidden fixed top-4 right-4 sm:top-6 sm:right-6 z-40">
+    <button
+      type="button"
+      onclick="toggleLanguage()"
+      class="flex items-center gap-2 px-4 py-2 rounded-full velvet-glass-panel text-xs text-[#F5EFE6] hover:border-[#E2BE7F] transition-colors cursor-pointer"
+    >
+      <i data-lucide="globe" class="w-3.5 h-3.5 text-[#E2BE7F]"></i>
+      <span class="lang-toggle-label font-ar-sans">English</span>
+    </button>
+  </header>
+
+  <!-- =========================================================================
+       2. MAIN INVITATION EXPERIENCE
+       ========================================================================= -->
+  <main id="main-content" class="relative z-10 opacity-0 pointer-events-none h-0 overflow-hidden transition-opacity duration-1000">
+
+    <!-- 3D TILT GOLD-FOIL ARCH INVITATION CARD -->
+    <section class="relative z-10 pt-20 pb-12 sm:pt-24 sm:pb-16 px-4 sm:px-6 reveal-block">
+      <div class="max-w-2xl mx-auto" style="perspective: 1200px;">
+        <div
+          id="foil-arch-card"
+          class="relative velvet-glass-panel arch-frame px-6 py-14 sm:px-14 sm:py-20 text-center overflow-hidden transition-transform duration-300 ease-out"
+        >
+          <!-- Specular Sheen Overlay -->
+          <div
+            id="foil-specular-glare"
+            class="pointer-events-none absolute inset-0 opacity-35 transition-opacity duration-300"
+            style="background: radial-gradient(circle at 50% 50%, rgba(249, 229, 184, 0.32), transparent 55%);"
+          ></div>
+
+          <!-- Inner Arch Hairline -->
+          <div class="pointer-events-none absolute inset-3.5 arch-frame border border-[#E2BE7F]/25"></div>
+
+          <!-- Top Monogram Crest -->
+          <div class="relative inline-flex items-center justify-center w-16 h-16 rounded-full border border-[#E2BE7F]/40 bg-[#0B090C]/70 mb-7">
+            <span id="card-monogram" class="text-lg text-[#E2BE7F] font-ar-display">س &amp; ك</span>
+          </div>
+
+          <!-- Family Blessing Line -->
+          <p id="card-family-line" class="text-base text-[#B6ABA0] mb-6 font-ar-sans">
+            بكل الحب والسرور تتشرف عائلتا
+          </p>
+
+          <!-- Prominent Liquid Gold Couple Names -->
+          <div class="my-4">
+            <h1 id="card-bride-name" class="gold-foil-text text-6xl sm:text-7xl md:text-8xl leading-[1.08] font-ar-display font-bold">
+              سلمى
+            </h1>
+
+            <div class="my-3 flex items-center justify-center gap-4">
+              <span class="h-px w-14 sm:w-20 bg-gradient-to-r from-transparent to-[#E2BE7F]/60"></span>
+              <span class="font-en-display italic text-3xl sm:text-4xl text-[#C98A92]">&amp;</span>
+              <span class="h-px w-14 sm:w-20 bg-gradient-to-l from-transparent to-[#E2BE7F]/60"></span>
+            </div>
+
+            <h1 id="card-groom-name" class="gold-foil-text text-6xl sm:text-7xl md:text-8xl leading-[1.08] font-ar-display font-bold">
+              كريم
+            </h1>
+          </div>
+
+          <!-- Formal Request Copy -->
+          <p id="card-request-line" class="mt-8 text-2xl sm:text-3xl leading-relaxed text-[#F5EFE6]/90 max-w-lg mx-auto whitespace-pre-line font-ar-display">
+            بدعوتكم لمشاركتهما فرحة العمر بمناسبة خطوبتهما
+في ليلة تفيض بالحب والأناقة.
+          </p>
+
+          <!-- Date & Venue Summary Pill -->
+          <div class="mt-9 inline-flex flex-wrap items-center justify-center gap-3 px-6 py-3 rounded-full bg-[#0B090C]/75 border border-[#E2BE7F]/30 text-xs sm:text-sm text-[#E2BE7F]">
+            <span id="pill-date" class="font-ar-sans"></span>
+            <span class="text-[#C98A92]">✦</span>
+            <span id="pill-venue" class="font-ar-sans">قصر البارون — الحديقة الملكية</span>
+          </div>
+
+          <!-- Scroll Down Prompt -->
+          <div class="mt-10 flex justify-center">
+            <a href="#celestial-countdown" class="inline-flex flex-col items-center gap-1.5 text-xs text-[#B6ABA0] hover:text-[#E2BE7F] transition-colors">
+              <span id="scroll-prompt-text" class="font-ar-sans">اكتشف تفاصيل الليلة</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 animate-bounce text-[#E2BE7F]"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KINETIC CELESTIAL COUNTDOWN (1 DAY / 24 HOURS REMAINING) -->
+    <section id="celestial-countdown" class="relative z-10 py-10 sm:py-14 px-4 sm:px-6 reveal-block">
+      <div class="max-w-3xl mx-auto velvet-glass-panel rounded-[2rem] p-7 sm:p-12 text-center">
+        <p id="cd-eyebrow" class="text-sm text-[#E2BE7F] mb-2 font-ar-sans">
+          العد التنازلي لليلة العمر
+        </p>
+        <h2 id="cd-heading" class="text-3xl sm:text-4xl text-[#F5EFE6] mb-8 font-ar-display font-bold">
+          موعد لقائنا تحت النجوم
+        </h2>
+
+        <div class="grid grid-cols-4 gap-2.5 sm:gap-5 max-w-xl mx-auto" dir="ltr">
+          <div class="rounded-2xl py-4 px-2 sm:py-6 sm:px-4 bg-[#0B090C]/80 border border-[#E2BE7F]/30 shadow-inner">
+            <div id="cd-days" class="gold-foil-text font-en-display font-semibold text-3xl sm:text-5xl leading-none" style="font-variant-numeric: tabular-nums;">01</div>
+            <div id="cd-label-days" class="mt-2 text-xs text-[#B6ABA0] font-ar-sans">يوم</div>
+          </div>
+          <div class="rounded-2xl py-4 px-2 sm:py-6 sm:px-4 bg-[#0B090C]/80 border border-[#E2BE7F]/30 shadow-inner">
+            <div id="cd-hours" class="gold-foil-text font-en-display font-semibold text-3xl sm:text-5xl leading-none" style="font-variant-numeric: tabular-nums;">00</div>
+            <div id="cd-label-hours" class="mt-2 text-xs text-[#B6ABA0] font-ar-sans">ساعة</div>
+          </div>
+          <div class="rounded-2xl py-4 px-2 sm:py-6 sm:px-4 bg-[#0B090C]/80 border border-[#E2BE7F]/30 shadow-inner">
+            <div id="cd-minutes" class="gold-foil-text font-en-display font-semibold text-3xl sm:text-5xl leading-none" style="font-variant-numeric: tabular-nums;">00</div>
+            <div id="cd-label-minutes" class="mt-2 text-xs text-[#B6ABA0] font-ar-sans">دقيقة</div>
+          </div>
+          <div class="rounded-2xl py-4 px-2 sm:py-6 sm:px-4 bg-[#0B090C]/80 border border-[#E2BE7F]/30 shadow-inner">
+            <div id="cd-seconds" class="gold-foil-text font-en-display font-semibold text-3xl sm:text-5xl leading-none" style="font-variant-numeric: tabular-nums;">00</div>
+            <div id="cd-label-seconds" class="mt-2 text-xs text-[#B6ABA0] font-ar-sans">ثانية</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EVENT DETAILS & INTERACTIVE SCRATCH-TO-REVEAL KEEPSAKE -->
+    <section class="relative z-10 py-10 sm:py-14 px-4 sm:px-6 reveal-block">
+      <div class="max-w-3xl mx-auto">
+        <div class="text-center mb-9">
+          <p id="details-eyebrow" class="text-sm text-[#E2BE7F] mb-2 font-ar-sans">
+            برنامج وتفاصيل الأمسية
+          </p>
+          <h2 id="details-heading" class="text-3xl sm:text-5xl text-[#F5EFE6] font-ar-display font-bold">
+            تفاصيل الحفل
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <!-- Date -->
+          <div class="velvet-glass-panel rounded-2xl p-5 sm:p-6 flex items-start gap-4 hover:border-[#E2BE7F]/50 transition-colors">
+            <div class="w-11 h-11 rounded-full flex-shrink-0 flex items-center justify-center bg-[#E2BE7F]/12 border border-[#E2BE7F]/35 text-[#E2BE7F]">
+              <i data-lucide="calendar" class="w-5 h-5"></i>
+            </div>
+            <div class="min-w-0 flex-1">
+              <p id="label-date" class="text-xs font-semibold text-[#E2BE7F] mb-1 font-ar-sans">التاريخ</p>
+              <p id="val-date" class="text-lg sm:text-xl text-[#F5EFE6] leading-snug font-ar-sans font-medium"></p>
+            </div>
+          </div>
+
+          <!-- Day -->
+          <div class="velvet-glass-panel rounded-2xl p-5 sm:p-6 flex items-start gap-4 hover:border-[#E2BE7F]/50 transition-colors">
+            <div class="w-11 h-11 rounded-full flex-shrink-0 flex items-center justify-center bg-[#E2BE7F]/12 border border-[#E2BE7F]/35 text-[#E2BE7F]">
+              <i data-lucide="star" class="w-5 h-5"></i>
+            </div>
+            <div class="min-w-0 flex-1">
+              <p id="label-day" class="text-xs font-semibold text-[#E2BE7F] mb-1 font-ar-sans">اليوم</p>
+              <p id="val-day" class="text-lg sm:text-xl text-[#F5EFE6] leading-snug font-ar-sans font-medium"></p>
+            </div>
+          </div>
+
+          <!-- Time -->
+          <div class="velvet-glass-panel rounded-2xl p-5 sm:p-6 flex items-start gap-4 hover:border-[#E2BE7F]/50 transition-colors">
+            <div class="w-11 h-11 rounded-full flex-shrink-0 flex items-center justify-center bg-[#E2BE7F]/12 border border-[#E2BE7F]/35 text-[#E2BE7F]">
+              <i data-lucide="clock" class="w-5 h-5"></i>
+            </div>
+            <div class="min-w-0 flex-1">
+              <p id="label-time" class="text-xs font-semibold text-[#E2BE7F] mb-1 font-ar-sans">الوقت</p>
+              <p id="val-time" class="text-lg sm:text-xl text-[#F5EFE6] leading-snug font-ar-sans font-medium">٨:٠٠ مساءً — ١٢:٠٠ منتصف الليل</p>
+            </div>
+          </div>
+
+          <!-- Venue -->
+          <div class="velvet-glass-panel rounded-2xl p-5 sm:p-6 flex items-start gap-4 hover:border-[#E2BE7F]/50 transition-colors">
+            <div class="w-11 h-11 rounded-full flex-shrink-0 flex items-center justify-center bg-[#E2BE7F]/12 border border-[#E2BE7F]/35 text-[#E2BE7F]">
+              <i data-lucide="sparkles" class="w-5 h-5"></i>
+            </div>
+            <div class="min-w-0 flex-1">
+              <p id="label-venue" class="text-xs font-semibold text-[#E2BE7F] mb-1 font-ar-sans">المكان</p>
+              <p id="val-venue" class="text-lg sm:text-xl text-[#F5EFE6] leading-snug font-ar-sans font-medium">قصر البارون — الحديقة الملكية</p>
+            </div>
+          </div>
+
+          <!-- Address -->
+          <div class="sm:col-span-2 velvet-glass-panel rounded-2xl p-5 sm:p-6 flex items-start gap-4 hover:border-[#E2BE7F]/50 transition-colors">
+            <div class="w-11 h-11 rounded-full flex-shrink-0 flex items-center justify-center bg-[#E2BE7F]/12 border border-[#E2BE7F]/35 text-[#E2BE7F]">
+              <i data-lucide="compass" class="w-5 h-5"></i>
+            </div>
+            <div class="min-w-0 flex-1">
+              <p id="label-address" class="text-xs font-semibold text-[#E2BE7F] mb-1 font-ar-sans">العنوان بالتفصيل</p>
+              <p id="val-address" class="text-lg sm:text-xl text-[#F5EFE6] leading-snug font-ar-sans font-medium">كورنيش النيل، الزمالك، القاهرة، مصر</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Scratch-to-Reveal Gold Foil Keepsake Card -->
+        <div class="mt-8 rounded-2xl border border-[#E2BE7F]/30 bg-[#0B090C]/75 p-5 sm:p-6 text-center">
+          <div class="flex items-center justify-center gap-2 text-xs text-[#E2BE7F] mb-3">
+            <i data-lucide="gift" class="w-4 h-4"></i>
+            <span id="scratch-title" class="font-ar-sans font-semibold">رسالة خاصة لكم — امسح البطاقة</span>
+          </div>
+
+          <div class="relative h-24 sm:h-28 rounded-xl overflow-hidden border border-[#E2BE7F]/25 flex items-center justify-center px-4 bg-[#17111D]">
+            <p id="scratch-secret-text" class="text-lg sm:text-2xl text-[#F9E5B8] font-ar-display font-bold">
+              «وجودكم هو أجمل هدية في بداية حكايتنا»
+            </p>
+            <canvas id="scratch-canvas" class="absolute inset-0 w-full h-full cursor-pointer touch-none"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VENUE LOCATION & GOOGLE MAPS DIRECTIONS -->
+    <section class="relative z-10 py-10 sm:py-14 px-4 sm:px-6 reveal-block">
+      <div class="max-w-3xl mx-auto velvet-glass-panel rounded-[2rem] overflow-hidden">
+        <!-- Decorative Nocturnal Map Header -->
+        <div class="relative h-48 sm:h-56 flex items-center justify-center bg-[#09070B] border-b border-[#E2BE7F]/25 overflow-hidden">
+          <svg viewBox="0 0 600 220" class="absolute inset-0 w-full h-full object-cover opacity-45" aria-hidden="true">
+            <path d="M0 55 Q 150 15, 300 65 T 600 45" fill="none" stroke="#E2BE7F" stroke-width="1" stroke-dasharray="4 6" />
+            <path d="M0 125 Q 180 175, 340 115 T 600 140" fill="none" stroke="#C98A92" stroke-width="1" />
+            <path d="M0 185 Q 210 140, 420 190 T 600 170" fill="none" stroke="#E2BE7F" stroke-width="0.8" />
+            <circle cx="300" cy="110" r="54" fill="none" stroke="#E2BE7F" stroke-opacity="0.4" />
+            <circle cx="300" cy="110" r="88" fill="none" stroke="#E2BE7F" stroke-opacity="0.2" />
+          </svg>
+
+          <div class="relative z-10 flex flex-col items-center">
+            <div class="w-16 h-16 rounded-full bg-[#16101B] border border-[#E2BE7F]/60 shadow-lg flex items-center justify-center text-[#E2BE7F]">
+              <i data-lucide="map-pin" class="w-7 h-7"></i>
+            </div>
+            <span id="map-badge" class="mt-2.5 px-4 py-1 rounded-full bg-[#16101B]/90 border border-[#E2BE7F]/30 text-[11px] text-[#E2BE7F] font-ar-sans">
+              موقع الحفل على الخريطة
+            </span>
+          </div>
+        </div>
+
+        <div class="p-7 sm:p-11 text-center">
+          <h2 id="map-venue-name" class="text-3xl sm:text-4xl text-[#F5EFE6] mb-2 font-ar-display font-bold">
+            قصر البارون — الحديقة الملكية
+          </h2>
+          <p id="map-venue-address" class="text-sm sm:text-base text-[#B6ABA0] max-w-md mx-auto mb-7 font-ar-sans">
+            كورنيش النيل، الزمالك، القاهرة، مصر
+          </p>
+
+          <a
+            id="google-maps-link"
+            href="https://www.google.com/maps/search/?api=1&query=Zamalek+Cairo+Egypt"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-velvet-outline inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-full text-sm font-semibold"
+          >
+            <i data-lucide="navigation" class="w-4 h-4 text-[#E2BE7F]"></i>
+            <span id="map-btn-label" class="font-ar-sans">فتح الموقع على الخريطة</span>
+            <i data-lucide="external-link" class="w-3.5 h-3.5 opacity-75"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIP WHATSAPP RSVP CONCIERGE -->
+    <section id="rsvp-section" class="relative z-10 py-10 sm:py-16 px-4 sm:px-6 reveal-block">
+      <div class="max-w-3xl mx-auto velvet-glass-panel rounded-[2.25rem] px-6 py-12 sm:px-14 sm:py-16 text-center">
+        <p id="rsvp-eyebrow" class="text-sm text-[#E2BE7F] mb-2 font-ar-sans">تأكيد الحضور</p>
+        <h2 id="rsvp-heading" class="text-3xl sm:text-5xl text-[#F5EFE6] mb-3 font-ar-display font-bold">يسعدنا تشريفكم</h2>
+        <p id="rsvp-headline" class="text-lg sm:text-2xl text-[#F5EFE6]/90 max-w-lg mx-auto mb-2 font-ar-display">
+          تكتمل فرحتنا بوجودكم معنا في هذه الليلة الاستثنائية.
+        </p>
+        <p id="rsvp-subtext" class="text-xs sm:text-sm text-[#B6ABA0] max-w-md mx-auto mb-8 font-ar-sans">
+          يرجى تأكيد الحضور لتجهيز مقاعدكم الخاصة.
+        </p>
+
+        <!-- Concierge Inputs -->
+        <div class="max-w-lg mx-auto space-y-4 mb-8 text-start">
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <div class="sm:col-span-2">
+              <label for="rsvp-guest-name" id="label-guest-name" class="block text-xs text-[#E2BE7F] mb-1.5 font-ar-sans">
+                الاسم الكريم
+              </label>
+              <input
+                id="rsvp-guest-name"
+                type="text"
+                placeholder="اكتب اسمك هنا..."
+                class="w-full px-4 py-3 rounded-xl bg-[#0B090C]/85 border border-[#E2BE7F]/30 text-sm text-[#F5EFE6] placeholder:text-[#B6ABA0]/45 focus:outline-none focus:border-[#E2BE7F] font-ar-sans"
+              />
+            </div>
+
+            <div>
+              <label for="rsvp-guest-count" class="flex items-center gap-1.5 text-xs text-[#E2BE7F] mb-1.5 font-ar-sans">
+                <i data-lucide="users" class="w-3.5 h-3.5"></i>
+                <span id="label-guest-count">عدد الأفراد</span>
+              </label>
+              <select
+                id="rsvp-guest-count"
+                class="w-full px-3.5 py-3 rounded-xl bg-[#0B090C]/85 border border-[#E2BE7F]/30 text-sm text-[#F5EFE6] focus:outline-none focus:border-[#E2BE7F] font-ar-sans"
+              >
+                <option value="1">١ فرد</option>
+                <option value="2" selected>٢ فرد</option>
+                <option value="3">٣ أفراد</option>
+                <option value="4">٤ أفراد</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="rsvp-song-request" class="flex items-center gap-1.5 text-xs text-[#E2BE7F] mb-1.5 font-ar-sans">
+              <i data-lucide="music" class="w-3.5 h-3.5"></i>
+              <span id="label-song-request">أغنية تحب سماعها في الحفل (اختياري)</span>
+            </label>
+            <input
+              id="rsvp-song-request"
+              type="text"
+              placeholder="اسم أغنيتك المفضلة للرقص..."
+              class="w-full px-4 py-3 rounded-xl bg-[#0B090C]/85 border border-[#E2BE7F]/30 text-sm text-[#F5EFE6] placeholder:text-[#B6ABA0]/45 focus:outline-none focus:border-[#E2BE7F] font-ar-sans"
+            />
+          </div>
+        </div>
+
+        <!-- WhatsApp Action Buttons -->
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3.5 max-w-xl mx-auto">
+          <button
+            type="button"
+            onclick="submitWhatsAppRsvp('accept')"
+            class="btn-liquid-gold flex-1 inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-full text-sm cursor-pointer font-ar-sans"
+          >
+            <i data-lucide="check" class="w-4 h-4 stroke-[2.5]"></i>
+            <span id="btn-accept-text">سأكون أول الحاضرين</span>
+          </button>
+
+          <button
+            type="button"
+            onclick="submitWhatsAppRsvp('decline')"
+            class="btn-velvet-outline flex-1 inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-full text-sm cursor-pointer font-ar-sans"
+          >
+            <i data-lucide="x" class="w-4 h-4 text-[#C98A92]"></i>
+            <span id="btn-decline-text">أعتذر عن الحضور</span>
+          </button>
+        </div>
+
+        <p class="mt-5 inline-flex items-center justify-center gap-1.5 text-xs text-[#B6ABA0] font-ar-sans">
+          <i data-lucide="send" class="w-3.5 h-3.5 text-[#E2BE7F]"></i>
+          <span id="rsvp-helper-note">سيتم فتح واتساب برسالة تأكيد جاهزة للإرسال مباشرة</span>
+        </p>
+
+        <div id="rsvp-feedback" class="hidden mt-4 max-w-md mx-auto px-4 py-2.5 rounded-full bg-[#E2BE7F]/15 border border-[#E2BE7F]/35 text-xs text-[#F9E5B8] font-ar-sans"></div>
+      </div>
+    </section>
+
+    <!-- CLOSING FOOTER WITH FLORAL GOLD ORNAMENT -->
+    <footer class="relative z-10 pt-10 pb-28 px-4 sm:px-6 text-center reveal-block">
+      <div class="max-w-2xl mx-auto">
+        <!-- Floral Gold SVG Ornament -->
+        <div class="flex items-center justify-center gap-3 mb-7">
+          <span class="h-px w-16 bg-[#E2BE7F]/35"></span>
+          <svg viewBox="0 0 64 32" class="w-12 h-6 text-[#E2BE7F]" fill="none" stroke="currentColor" stroke-width="1.3">
+            <path d="M32 28 C32 14, 18 6, 8 12 C16 18, 24 20, 32 28 Z" />
+            <path d="M32 28 C32 14, 46 6, 56 12 C48 18, 40 20, 32 28 Z" />
+            <circle cx="32" cy="8" r="2.5" fill="currentColor" />
+          </svg>
+          <span class="h-px w-16 bg-[#E2BE7F]/35"></span>
+        </div>
+
+        <blockquote id="footer-quote" class="text-3xl sm:text-5xl leading-snug text-[#F5EFE6] whitespace-pre-line mb-6 font-ar-display font-bold">
+          «بداية حكاية جميلة،
+وذكريات تدوم مدى الحياة.»
+        </blockquote>
+
+        <p id="footer-couple-names" class="gold-foil-text text-2xl mb-9 font-ar-display font-bold">
+          سلمى &amp; كريم
+        </p>
+
+        <button
+          type="button"
+          onclick="replayOpeningGate()"
+          class="btn-velvet-outline inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs cursor-pointer"
+        >
+          <i data-lucide="rotate-ccw" class="w-3.5 h-3.5 text-[#E2BE7F]"></i>
+          <span id="replay-btn-label" class="font-ar-sans">إعادة عرض الختم الملكي</span>
+        </button>
+      </div>
+    </footer>
+  </main>
+
+  <!-- =========================================================================
+       3. FLOATING SOUND TOGGLE & LIVE CUSTOMIZE STUDIO DRAWER
+       ========================================================================= -->
+  <!-- Sound Toggle (Bottom-Right) -->
+  <button
+    type="button"
+    onclick="toggleAmbientMusic()"
+    aria-label="Toggle Background Music"
+    class="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-40 flex items-center gap-2.5 px-3.5 py-2.5 rounded-full velvet-glass-panel text-xs text-[#F5EFE6] hover:border-[#E2BE7F] transition-all cursor-pointer"
+  >
+    <span id="music-icon-badge" class="w-7 h-7 rounded-full flex items-center justify-center bg-[#E2BE7F]/15 text-[#E2BE7F]">
+      <i data-lucide="volume-x" id="music-icon" class="w-3.5 h-3.5"></i>
+    </span>
+    <span id="music-status-label" class="hidden sm:inline font-ar-sans">تشغيل الموسيقى</span>
+  </button>
+
+  <!-- Customize Studio Trigger (Bottom-Left) -->
+  <button
+    type="button"
+    onclick="openCustomizerDrawer()"
+    aria-label="Customize Invitation"
+    class="fixed bottom-4 left-4 sm:bottom-6 sm:left-6 z-40 flex items-center gap-2 px-3.5 py-2.5 rounded-full velvet-glass-panel text-xs text-[#F5EFE6] hover:border-[#E2BE7F] transition-all cursor-pointer"
+  >
+    <i data-lucide="sliders-horizontal" class="w-3.5 h-3.5 text-[#E2BE7F]"></i>
+    <span id="customizer-trigger-label" class="hidden sm:inline font-ar-sans">تخصيص</span>
+  </button>
+
+  <!-- Customize Studio Modal Drawer -->
+  <div id="customizer-modal" class="hidden fixed inset-0 z-50 flex items-end sm:items-center justify-center p-4 bg-black/75 backdrop-blur-xs">
+    <div class="w-full max-w-md rounded-3xl bg-[#16101B] border border-[#E2BE7F]/40 p-6 max-h-[86vh] overflow-y-auto shadow-2xl">
+      <div class="flex items-center justify-between pb-3 mb-4 border-b border-[#E2BE7F]/20">
+        <h3 id="drawer-title" class="text-xl text-[#E2BE7F] font-ar-sans font-bold">تخصيص الدعوة مباشرة</h3>
+        <button type="button" onclick="closeCustomizerDrawer()" class="p-2 rounded-full hover:bg-white/10 text-[#B6ABA0] cursor-pointer">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <div class="space-y-3.5 text-xs font-ar-sans">
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label id="lbl-edit-bride" class="block text-[#B6ABA0] mb-1">اسم العروس</label>
+            <input id="inp-bride" type="text" oninput="applyLiveEdit()" class="w-full px-3 py-2 rounded-xl bg-[#0B090C] border border-[#E2BE7F]/30 text-[#F5EFE6]" />
+          </div>
+          <div>
+            <label id="lbl-edit-groom" class="block text-[#B6ABA0] mb-1">اسم العريس</label>
+            <input id="inp-groom" type="text" oninput="applyLiveEdit()" class="w-full px-3 py-2 rounded-xl bg-[#0B090C] border border-[#E2BE7F]/30 text-[#F5EFE6]" />
+          </div>
+        </div>
+
+        <div>
+          <label id="lbl-edit-date" class="block text-[#B6ABA0] mb-1">تاريخ الحفل (نص)</label>
+          <input id="inp-date-text" type="text" oninput="applyLiveEdit()" class="w-full px-3 py-2 rounded-xl bg-[#0B090C] border border-[#E2BE7F]/30 text-[#F5EFE6]" />
+        </div>
+
+        <div>
+          <label id="lbl-edit-iso" class="block text-[#B6ABA0] mb-1">موعد العد التنازلي</label>
+          <input id="inp-iso-date" type="datetime-local" oninput="applyLiveEdit()" class="w-full px-3 py-2 rounded-xl bg-[#0B090C] border border-[#E2BE7F]/30 text-[#F5EFE6]" />
+        </div>
+
+        <div>
+          <label id="lbl-edit-venue" class="block text-[#B6ABA0] mb-1">اسم المكان</label>
+          <input id="inp-venue" type="text" oninput="applyLiveEdit()" class="w-full px-3 py-2 rounded-xl bg-[#0B090C] border border-[#E2BE7F]/30 text-[#F5EFE6]" />
+        </div>
+
+        <div>
+          <label id="lbl-edit-map" class="block text-[#B6ABA0] mb-1">رابط خرائط جوجل</label>
+          <input id="inp-map" type="url" oninput="applyLiveEdit()" class="w-full px-3 py-2 rounded-xl bg-[#0B090C] border border-[#E2BE7F]/30 text-[#F5EFE6]" />
+        </div>
+
+        <div>
+          <label id="lbl-edit-wa" class="block text-[#B6ABA0] mb-1">رقم الواتساب (بكود الدولة)</label>
+          <input id="inp-wa" type="text" oninput="applyLiveEdit()" class="w-full px-3 py-2 rounded-xl bg-[#0B090C] border border-[#E2BE7F]/30 text-[#F5EFE6]" />
+        </div>
+
+        <div>
+          <label id="lbl-edit-secret" class="block text-[#B6ABA0] mb-1">الرسالة السرية (بطاقة المسح)</label>
+          <input id="inp-secret" type="text" oninput="applyLiveEdit()" class="w-full px-3 py-2 rounded-xl bg-[#0B090C] border border-[#E2BE7F]/30 text-[#F5EFE6]" />
+        </div>
+      </div>
+
+      <div class="mt-5 pt-4 border-t border-[#E2BE7F]/20 flex items-center justify-between gap-3">
+        <button type="button" onclick="resetConfigToDefault()" id="btn-reset-edit" class="px-4 py-2 rounded-full border border-[#E2BE7F]/30 text-xs text-[#B6ABA0] hover:text-white cursor-pointer">
+          استعادة الافتراضي
+        </button>
+        <button type="button" onclick="closeCustomizerDrawer()" id="btn-done-edit" class="btn-liquid-gold px-6 py-2 rounded-full text-xs cursor-pointer">
+          حفظ وإغلاق
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       4. APPLICATION LOGIC & INTERACTIVE CONTROLLERS
+       ========================================================================= -->
+  <script>
+    // Dynamically calculate 1 day (24 hours) ahead from page load
+    function createTomorrowDefaults() {
+      const target = new Date(Date.now() + 24 * 60 * 60 * 1000);
+      const pad = (n) => String(n).padStart(2, '0');
+      const localIso = `${target.getFullYear()}-${pad(target.getMonth() + 1)}-${pad(target.getDate())}T${pad(target.getHours())}:${pad(target.getMinutes())}:${pad(target.getSeconds())}`;
+      const arDate = new Intl.DateTimeFormat('ar-EG', { day: 'numeric', month: 'long', year: 'numeric' }).format(target);
+      const enDate = new Intl.DateTimeFormat('en-US', { month: 'long', day: 'numeric', year: 'numeric' }).format(target);
+      const arDay = new Intl.DateTimeFormat('ar-EG', { weekday: 'long' }).format(target);
+      const enDay = new Intl.DateTimeFormat('en-US', { weekday: 'long' }).format(target);
+      return { iso: localIso, arDate, enDate, arDay, enDay };
+    }
+
+    function buildInitialState() {
+      const t = createTomorrowDefaults();
+      return {
+        lang: 'ar',
+        brideName: { ar: 'سلمى', en: 'Salma' },
+        groomName: { ar: 'كريم', en: 'Karim' },
+        isoDateTime: t.iso,
+        displayDate: { ar: t.arDate, en: t.enDate },
+        dayOfWeek: { ar: t.arDay, en: t.enDay },
+        displayTime: { ar: '٨:٠٠ مساءً — ١٢:٠٠ منتصف الليل', en: '8:00 PM — 12:00 AM' },
+        venueName: { ar: 'قصر البارون — الحديقة الملكية', en: 'The Royal Pavilion & Botanical Gardens' },
+        venueAddress: { ar: 'كورنيش النيل، الزمالك، القاهرة، مصر', en: 'Nile Corniche, Zamalek, Cairo, Egypt' },
+        googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=Zamalek+Cairo+Egypt',
+        whatsappNumber: '201000000000',
+        scratchSecret: {
+          ar: '«وجودكم هو أجمل هدية في بداية حكايتنا»',
+          en: '“Your presence is the finest gift at the start of our forever.”'
+        }
+      };
+    }
+
+    let state = buildInitialState();
+    let scratchRevealed = false;
+    let isScratching = false;
+
+    // 1. Render all localized & editable content into the DOM
+    function renderAllContent() {
+      const l = state.lang;
+      const isAr = l === 'ar';
+
+      document.documentElement.lang = l;
+      document.documentElement.dir = isAr ? 'rtl' : 'ltr';
+
+      // Language buttons
+      document.querySelectorAll('.lang-toggle-label').forEach((el) => {
+        el.textContent = isAr ? 'English' : 'العربية';
+      });
+
+      // Opening Gate
+      document.getElementById('gate-eyebrow').textContent = isAr ? 'دعوة خاصة لحفل خطوبة' : 'AN EXCLUSIVE ENGAGEMENT INVITATION';
+      document.getElementById('gate-couple-names').textContent = `${state.brideName[l]} & ${state.groomName[l]}`;
+      document.getElementById('gate-prompt').textContent = isAr ? 'اضغط على الختم الذهبي لفتح الدعوة' : 'TAP THE GOLD WAX SEAL TO UNLOCK';
+      document.getElementById('gate-date').textContent = state.displayDate[l];
+      document.getElementById('seal-monogram').textContent = isAr
+        ? `${state.brideName.ar.charAt(0)} & ${state.groomName.ar.charAt(0)}`
+        : `${state.brideName.en.charAt(0)} & ${state.groomName.en.charAt(0)}`;
+
+      // Arch Card
+      document.getElementById('card-monogram').textContent = document.getElementById('seal-monogram').textContent;
+      document.getElementById('card-family-line').textContent = isAr ? 'بكل الحب والسرور تتشرف عائلتا' : 'Together with their beloved families';
+      document.getElementById('card-bride-name').textContent = state.brideName[l];
+      document.getElementById('card-groom-name').textContent = state.groomName[l];
+      document.getElementById('card-request-line').textContent = isAr
+        ? 'بدعوتكم لمشاركتهما فرحة العمر بمناسبة خطوبتهما\nفي ليلة تفيض بالحب والأناقة.'
+        : 'Request the pleasure of your company\nto celebrate their engagement under the stars.';
+      document.getElementById('pill-date').textContent = state.displayDate[l];
+      document.getElementById('pill-venue').textContent = state.venueName[l];
+      document.getElementById('scroll-prompt-text').textContent = isAr ? 'اكتشف تفاصيل الليلة' : 'Explore The Evening';
+
+      // Countdown Labels
+      document.getElementById('cd-eyebrow').textContent = isAr ? 'العد التنازلي لليلة العمر' : 'COUNTING EVERY HEARTBEAT';
+      document.getElementById('cd-heading').textContent = isAr ? 'موعد لقائنا تحت النجوم' : 'Until We Gather Under The Stars';
+      document.getElementById('cd-label-days').textContent = isAr ? 'يوم' : 'Days';
+      document.getElementById('cd-label-hours').textContent = isAr ? 'ساعة' : 'Hours';
+      document.getElementById('cd-label-minutes').textContent = isAr ? 'دقيقة' : 'Minutes';
+      document.getElementById('cd-label-seconds').textContent = isAr ? 'ثانية' : 'Seconds';
+
+      // Event Details
+      document.getElementById('details-eyebrow').textContent = isAr ? 'برنامج وتفاصيل الأمسية' : 'EVENING ITINERARY';
+      document.getElementById('details-heading').textContent = isAr ? 'تفاصيل الحفل' : 'Event Details';
+      document.getElementById('label-date').textContent = isAr ? 'التاريخ' : 'DATE';
+      document.getElementById('val-date').textContent = state.displayDate[l];
+      document.getElementById('label-day').textContent = isAr ? 'اليوم' : 'DAY';
+      document.getElementById('val-day').textContent = state.dayOfWeek[l];
+      document.getElementById('label-time').textContent = isAr ? 'الوقت' : 'TIME';
+      document.getElementById('val-time').textContent = state.displayTime[l];
+      document.getElementById('label-venue').textContent = isAr ? 'المكان' : 'VENUE';
+      document.getElementById('val-venue').textContent = state.venueName[l];
+      document.getElementById('label-address').textContent = isAr ? 'العنوان بالتفصيل' : 'ADDRESS';
+      document.getElementById('val-address').textContent = state.venueAddress[l];
+
+      // Scratch Card
+      document.getElementById('scratch-title').textContent = isAr ? 'رسالة خاصة لكم — امسح البطاقة' : 'A SECRET NOTE — SCRATCH TO REVEAL';
+      document.getElementById('scratch-secret-text').textContent = state.scratchSecret[l];
+      if (!scratchRevealed) {
+        initScratchCanvas();
+      }
+
+      // Map Section
+      document.getElementById('map-badge').textContent = isAr ? 'موقع الحفل على الخريطة' : 'DESTINATION PIN';
+      document.getElementById('map-venue-name').textContent = state.venueName[l];
+      document.getElementById('map-venue-address').textContent = state.venueAddress[l];
+      document.getElementById('map-btn-label').textContent = isAr ? 'فتح الموقع على الخريطة' : 'GET DIRECTIONS';
+      document.getElementById('google-maps-link').href = state.googleMapsUrl;
+
+      // RSVP Section
+      document.getElementById('rsvp-eyebrow').textContent = isAr ? 'تأكيد الحضور' : 'KINDLY RESPOND';
+      document.getElementById('rsvp-heading').textContent = isAr ? 'يسعدنا تشريفكم' : 'R.S.V.P.';
+      document.getElementById('rsvp-headline').textContent = isAr
+        ? 'تكتمل فرحتنا بوجودكم معنا في هذه الليلة الاستثنائية.'
+        : 'We would be delighted to celebrate this special moment with you.';
+      document.getElementById('rsvp-subtext').textContent = isAr
+        ? 'يرجى تأكيد الحضور لتجهيز مقاعدكم الخاصة.'
+        : 'Kindly confirm your attendance so we may reserve your table.';
+      document.getElementById('label-guest-name').textContent = isAr ? 'الاسم الكريم' : 'Your Full Name';
+      document.getElementById('rsvp-guest-name').placeholder = isAr ? 'اكتب اسمك هنا...' : 'Enter your name...';
+      document.getElementById('label-guest-count').textContent = isAr ? 'عدد الأفراد' : 'Guests';
+      const countSel = document.getElementById('rsvp-guest-count');
+      countSel.options[0].text = isAr ? '١ فرد' : '1 Guest';
+      countSel.options[1].text = isAr ? '٢ فرد' : '2 Guests';
+      countSel.options[2].text = isAr ? '٣ أفراد' : '3 Guests';
+      countSel.options[3].text = isAr ? '٤ أفراد' : '4 Guests';
+      document.getElementById('label-song-request').textContent = isAr
+        ? 'أغنية تحب سماعها في الحفل (اختياري)'
+        : 'Song Request (Optional)';
+      document.getElementById('rsvp-song-request').placeholder = isAr
+        ? 'اسم أغنيتك المفضلة للرقص...'
+        : 'Suggest a song for the dancefloor...';
+      document.getElementById('btn-accept-text').textContent = isAr ? 'سأكون أول الحاضرين' : "YES, I'LL BE THERE";
+      document.getElementById('btn-decline-text').textContent = isAr ? 'أعتذر عن الحضور' : "UNFORTUNATELY, I CAN'T";
+      document.getElementById('rsvp-helper-note').textContent = isAr
+        ? 'سيتم فتح واتساب برسالة تأكيد جاهزة للإرسال مباشرة'
+        : 'Opens WhatsApp with your pre-filled RSVP message';
+
+      // Footer & Controls
+      document.getElementById('footer-quote').textContent = isAr
+        ? '«بداية حكاية جميلة،\nوذكريات تدوم مدى الحياة.»'
+        : '“A beautiful beginning,\na lifetime of memories.”';
+      document.getElementById('footer-couple-names').textContent = `${state.brideName[l]} & ${state.groomName[l]}`;
+      document.getElementById('replay-btn-label').textContent = isAr ? 'إعادة عرض الختم الملكي' : 'Replay Wax Seal';
+      document.getElementById('customizer-trigger-label').textContent = isAr ? 'تخصيص' : 'Customize';
+      document.getElementById('music-status-label').textContent = isMusicPlaying
+        ? (isAr ? 'موسيقى هادئة' : 'Nocturne Harp')
+        : (isAr ? 'تشغيل الموسيقى' : 'Sound Off');
+
+      // Customizer Drawer Labels
+      document.getElementById('drawer-title').textContent = isAr ? 'تخصيص الدعوة مباشرة' : 'Live Invitation Editor';
+      document.getElementById('lbl-edit-bride').textContent = isAr ? 'اسم العروس' : 'Bride Name';
+      document.getElementById('lbl-edit-groom').textContent = isAr ? 'اسم العريس' : 'Groom Name';
+      document.getElementById('lbl-edit-date').textContent = isAr ? 'تاريخ الحفل (نص)' : 'Display Date';
+      document.getElementById('lbl-edit-iso').textContent = isAr ? 'موعد العد التنازلي' : 'Countdown Target';
+      document.getElementById('lbl-edit-venue').textContent = isAr ? 'اسم المكان' : 'Venue Name';
+      document.getElementById('lbl-edit-map').textContent = isAr ? 'رابط خرائط جوجل' : 'Google Maps URL';
+      document.getElementById('lbl-edit-wa').textContent = isAr ? 'رقم الواتساب (بكود الدولة)' : 'WhatsApp Number';
+      document.getElementById('lbl-edit-secret').textContent = isAr ? 'الرسالة السرية (بطاقة المسح)' : 'Secret Scratch Note';
+      document.getElementById('btn-reset-edit').textContent = isAr ? 'استعادة الافتراضي' : 'Reset';
+      document.getElementById('btn-done-edit').textContent = isAr ? 'حفظ وإغلاق' : 'Done';
+    }
+
+    function toggleLanguage() {
+      state.lang = state.lang === 'ar' ? 'en' : 'ar';
+      renderAllContent();
+    }
+
+    // 2. Velvet Curtain Opening Gate & Replay
+    function unlockInvitation() {
+      const topCurtain = document.getElementById('curtain-top');
+      const bottomCurtain = document.getElementById('curtain-bottom');
+      const sealWrap = document.getElementById('wax-seal-wrapper');
+      const gateLang = document.getElementById('gate-lang-wrap');
+      const gate = document.getElementById('opening-gate');
+      const main = document.getElementById('main-content');
+      const header = document.getElementById('main-header');
+
+      sealWrap.style.transform = 'scale(1.5) rotate(12deg)';
+      sealWrap.style.opacity = '0';
+      gateLang.style.opacity = '0';
+      topCurtain.style.transform = 'translateY(-102%)';
+      bottomCurtain.style.transform = 'translateY(102%)';
+
+      setTimeout(() => {
+        gate.classList.add('hidden');
+        header.classList.remove('hidden');
+        main.classList.remove('opacity-0', 'pointer-events-none', 'h-0', 'overflow-hidden');
+        main.classList.add('opacity-100');
+        initScratchCanvas();
+        triggerScrollReveal();
+      }, 850);
+    }
+
+    function replayOpeningGate() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      const topCurtain = document.getElementById('curtain-top');
+      const bottomCurtain = document.getElementById('curtain-bottom');
+      const sealWrap = document.getElementById('wax-seal-wrapper');
+      const gateLang = document.getElementById('gate-lang-wrap');
+      const gate = document.getElementById('opening-gate');
+      const main = document.getElementById('main-content');
+      const header = document.getElementById('main-header');
+
+      gate.classList.remove('hidden');
+      header.classList.add('hidden');
+      main.classList.add('opacity-0', 'pointer-events-none', 'h-0', 'overflow-hidden');
+      main.classList.remove('opacity-100');
+
+      requestAnimationFrame(() => {
+        sealWrap.style.transform = 'scale(1) rotate(0deg)';
+        sealWrap.style.opacity = '1';
+        gateLang.style.opacity = '1';
+        topCurtain.style.transform = 'translateY(0%)';
+        bottomCurtain.style.transform = 'translateY(0%)';
+      });
+    }
+
+    // 3. 3D Tilt Gold-Foil Arch Invitation Card
+    function initArchCardTilt() {
+      const card = document.getElementById('foil-arch-card');
+      const glare = document.getElementById('foil-specular-glare');
+      if (!card || !glare) return;
+
+      const handleMove = (e) => {
+        const rect = card.getBoundingClientRect();
+        const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+        const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+        const x = (clientX - rect.left) / rect.width;
+        const y = (clientY - rect.top) / rect.height;
+        const rotateY = (x - 0.5) * 12;
+        const rotateX = (0.5 - y) * 12;
+        card.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+        glare.style.background = `radial-gradient(circle at ${x * 100}% ${y * 100}%, rgba(249, 229, 184, 0.32), transparent 55%)`;
+      };
+
+      const reset = () => {
+        card.style.transform = 'rotateX(0deg) rotateY(0deg)';
+      };
+
+      card.addEventListener('mousemove', handleMove);
+      card.addEventListener('mouseleave', reset);
+      card.addEventListener('touchmove', handleMove, { passive: true });
+      card.addEventListener('touchend', reset);
+    }
+
+    // 4. Live Countdown Timer (1 Day Default)
+    function updateCountdown() {
+      const target = new Date(state.isoDateTime).getTime();
+      const now = Date.now();
+      const diff = Math.max(0, target - now);
+
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const minutes = Math.floor((diff / (1000 * 60)) % 60);
+      const seconds = Math.floor((diff / 1000) % 60);
+
+      document.getElementById('cd-days').textContent = String(days).padStart(2, '0');
+      document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
+      document.getElementById('cd-minutes').textContent = String(minutes).padStart(2, '0');
+      document.getElementById('cd-seconds').textContent = String(seconds).padStart(2, '0');
+    }
+
+    // 5. Interactive Scratch-to-Reveal Gold Foil Canvas
+    function initScratchCanvas() {
+      const canvas = document.getElementById('scratch-canvas');
+      if (!canvas || scratchRevealed) return;
+      const rect = canvas.getBoundingClientRect();
+      if (rect.width === 0 || rect.height === 0) return;
+
+      const dpr = window.devicePixelRatio || 1;
+      canvas.width = rect.width * dpr;
+      canvas.height = rect.height * dpr;
+      const ctx = canvas.getContext('2d');
+      ctx.scale(dpr, dpr);
+
+      const grad = ctx.createLinearGradient(0, 0, rect.width, rect.height);
+      grad.addColorStop(0, '#B88B4A');
+      grad.addColorStop(0.5, '#E8C98E');
+      grad.addColorStop(1, '#9E7438');
+      ctx.fillStyle = grad;
+      ctx.fillRect(0, 0, rect.width, rect.height);
+
+      ctx.fillStyle = 'rgba(18, 14, 22, 0.78)';
+      ctx.font = state.lang === 'ar' ? '700 14px Cairo, sans-serif' : '600 12px Cinzel, serif';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(
+        state.lang === 'ar' ? '✨ امسح هنا بإصبعك لكشف الرسالة ✨' : '✨ RUB HERE TO REVEAL SECRET NOTE ✨',
+        rect.width / 2,
+        rect.height / 2
+      );
+    }
+
+    function setupScratchListeners() {
+      const canvas = document.getElementById('scratch-canvas');
+      if (!canvas) return;
+
+      const scratchAt = (clientX, clientY) => {
+        if (scratchRevealed) return;
+        const rect = canvas.getBoundingClientRect();
+        const x = clientX - rect.left;
+        const y = clientY - rect.top;
+        const ctx = canvas.getContext('2d');
+        ctx.globalCompositeOperation = 'destination-out';
+        ctx.beginPath();
+        ctx.arc(x, y, 22, 0, Math.PI * 2);
+        ctx.fill();
+
+        const imgData = ctx.getImageData(0, 0, canvas.width, canvas.height).data;
+        let transparent = 0;
+        for (let i = 3; i < imgData.length; i += 32) {
+          if (imgData[i] === 0) transparent++;
+        }
+        if (transparent / (imgData.length / 32) > 0.4) {
+          scratchRevealed = true;
+          canvas.style.display = 'none';
+        }
+      };
+
+      canvas.addEventListener('mousedown', (e) => { isScratching = true; scratchAt(e.clientX, e.clientY); });
+      canvas.addEventListener('mousemove', (e) => { if (isScratching) scratchAt(e.clientX, e.clientY); });
+      window.addEventListener('mouseup', () => { isScratching = false; });
+      canvas.addEventListener('touchstart', (e) => { isScratching = true; scratchAt(e.touches[0].clientX, e.touches[0].clientY); }, { passive: true });
+      canvas.addEventListener('touchmove', (e) => { if (isScratching) scratchAt(e.touches[0].clientX, e.touches[0].clientY); }, { passive: true });
+      canvas.addEventListener('touchend', () => { isScratching = false; });
+    }
+
+    // 6. VIP WhatsApp RSVP Concierge
+    function submitWhatsAppRsvp(status) {
+      const l = state.lang;
+      const guestName = document.getElementById('rsvp-guest-name').value.trim();
+      const guestsCount = document.getElementById('rsvp-guest-count').value;
+      const songRequest = document.getElementById('rsvp-song-request').value.trim();
+      const bride = state.brideName[l];
+      const groom = state.groomName[l];
+      const date = state.displayDate[l];
+      const cleanNumber = String(state.whatsappNumber || '').replace(/[^\d]/g, '');
+
+      let message = '';
+      if (l === 'ar') {
+        const intro = guestName ? `مرحباً ${bride} و ${groom}، معكم ${guestName}. ` : `مرحباً ${bride} و ${groom}! `;
+        if (status === 'accept') {
+          const countTxt = `عدد الحضور: ${guestsCount}. `;
+          const songTxt = songRequest ? `أغنية مقترحة للاحتفال: "${songRequest}". ` : '';
+          message = `${intro}يسعدني جداً تأكيد حضوري حفل خطوبتكما يوم ${date}. ${countTxt}${songTxt}ألف مبروك ونتمنى لكما حياة مليئة بالسعادة!`;
+        } else {
+          message = `${intro}شكراً جزيلاً على الدعوة الراقية، أعتذر لعدم تمكني من الحضور يوم ${date}، وأتمنى لكما كل السعادة والتوفيق!`;
+        }
+      } else {
+        const intro = guestName ? `Hello ${bride} & ${groom}, this is ${guestName}. ` : `Hello ${bride} & ${groom}! `;
+        if (status === 'accept') {
+          const countTxt = `Party size: ${guestsCount}. `;
+          const songTxt = songRequest ? `Song request: "${songRequest}". ` : '';
+          message = `${intro}With great joy, I confirm my attendance at your engagement celebration on ${date}. ${countTxt}${songTxt}Warmest congratulations!`;
+        } else {
+          message = `${intro}Thank you so much for the lovely invitation. Unfortunately, I won't be able to make it on ${date}, sending you both my warmest wishes!`;
+        }
+      }
+
+      const feedback = document.getElementById('rsvp-feedback');
+      feedback.classList.remove('hidden');
+      feedback.textContent = status === 'accept'
+        ? (l === 'ar' ? 'تم تجهيز رسالة تأكيد حضورك عبر واتساب!' : 'Your celebratory WhatsApp RSVP is ready!')
+        : (l === 'ar' ? 'تم تجهيز رسالة الاعتذار عبر واتساب.' : 'Your WhatsApp note is ready to send.');
+
+      window.open(`https://wa.me/${cleanNumber}?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
+    }
+
+    // 7. Live Customize Studio Drawer
+    function openCustomizerDrawer() {
+      const l = state.lang;
+      document.getElementById('inp-bride').value = state.brideName[l];
+      document.getElementById('inp-groom').value = state.groomName[l];
+      document.getElementById('inp-date-text').value = state.displayDate[l];
+      document.getElementById('inp-iso-date').value = state.isoDateTime.slice(0, 16);
+      document.getElementById('inp-venue').value = state.venueName[l];
+      document.getElementById('inp-map').value = state.googleMapsUrl;
+      document.getElementById('inp-wa').value = state.whatsappNumber;
+      document.getElementById('inp-secret').value = state.scratchSecret[l];
+      document.getElementById('customizer-modal').classList.remove('hidden');
+    }
+
+    function closeCustomizerDrawer() {
+      document.getElementById('customizer-modal').classList.add('hidden');
+    }
+
+    function applyLiveEdit() {
+      const l = state.lang;
+      state.brideName[l] = document.getElementById('inp-bride').value || state.brideName[l];
+      state.groomName[l] = document.getElementById('inp-groom').value || state.groomName[l];
+      state.displayDate[l] = document.getElementById('inp-date-text').value || state.displayDate[l];
+      const isoVal = document.getElementById('inp-iso-date').value;
+      if (isoVal) state.isoDateTime = isoVal;
+      state.venueName[l] = document.getElementById('inp-venue').value || state.venueName[l];
+      state.googleMapsUrl = document.getElementById('inp-map').value || state.googleMapsUrl;
+      state.whatsappNumber = document.getElementById('inp-wa').value || state.whatsappNumber;
+      state.scratchSecret[l] = document.getElementById('inp-secret').value || state.scratchSecret[l];
+      renderAllContent();
+      updateCountdown();
+    }
+
+    function resetConfigToDefault() {
+      const currentLang = state.lang;
+      state = buildInitialState();
+      state.lang = currentLang;
+      scratchRevealed = false;
+      const canvas = document.getElementById('scratch-canvas');
+      if (canvas) canvas.style.display = 'block';
+      openCustomizerDrawer();
+      renderAllContent();
+      updateCountdown();
+    }
+
+    // 8. User-Initiated Ambient Piano/Harp Web Audio Synthesizer
+    let audioCtx = null;
+    let musicInterval = null;
+    let isMusicPlaying = false;
+
+    async function toggleAmbientMusic() {
+      const badge = document.getElementById('music-icon-badge');
+      const iconEl = document.getElementById('music-icon');
+      const labelEl = document.getElementById('music-status-label');
+      const isAr = state.lang === 'ar';
+
+      if (isMusicPlaying) {
+        clearInterval(musicInterval);
+        musicInterval = null;
+        isMusicPlaying = false;
+        badge.className = 'w-7 h-7 rounded-full flex items-center justify-center bg-[#E2BE7F]/15 text-[#E2BE7F]';
+        iconEl.setAttribute('data-lucide', 'volume-x');
+        labelEl.textContent = isAr ? 'تشغيل الموسيقى' : 'Sound Off';
+        lucide.createIcons();
+        return;
+      }
+
+      try {
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        if (!AudioCtx) return;
+        if (!audioCtx) audioCtx = new AudioCtx();
+        if (audioCtx.state === 'suspended') await audioCtx.resume();
+
+        const chords = [
+          [146.83, 220.0, 277.18, 293.66, 349.23],
+          [116.54, 174.61, 220.0, 293.66, 349.23],
+          [130.81, 196.0, 246.94, 293.66, 329.63],
+          [110.0, 164.81, 220.0, 277.18, 329.63]
+        ];
+        let step = 0;
+
+        const pluck = (freq) => {
+          if (!audioCtx || audioCtx.state !== 'running') return;
+          const now = audioCtx.currentTime;
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          const filter = audioCtx.createBiquadFilter();
+
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(freq, now);
+          filter.type = 'lowpass';
+          filter.frequency.setValueAtTime(850, now);
+
+          gain.gain.setValueAtTime(0.0001, now);
+          gain.gain.exponentialRampToValueAtTime(0.032, now + 0.12);
+          gain.gain.exponentialRampToValueAtTime(0.0001, now + 2.6);
+
+          osc.connect(filter);
+          filter.connect(gain);
+          gain.connect(audioCtx.destination);
+          osc.start(now);
+          osc.stop(now + 2.7);
+        };
+
+        pluck(chords[0][0]);
+        musicInterval = setInterval(() => {
+          step += 1;
+          const c = chords[Math.floor(step / 5) % chords.length];
+          pluck(c[step % 5]);
+        }, 650);
+
+        isMusicPlaying = true;
+        badge.className = 'w-7 h-7 rounded-full flex items-center justify-center bg-[#E2BE7F] text-[#120E16]';
+        iconEl.setAttribute('data-lucide', 'volume-2');
+        labelEl.textContent = isAr ? 'موسيقى هادئة' : 'Nocturne Harp';
+        lucide.createIcons();
+      } catch (err) {
+        isMusicPlaying = false;
+      }
+    }
+
+    // 9. Floating Gold Dust Particle Canvas
+    function initGoldDustParticles() {
+      const canvas = document.getElementById('gold-dust-canvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      let width = (canvas.width = window.innerWidth);
+      let height = (canvas.height = window.innerHeight);
+
+      window.addEventListener('resize', () => {
+        width = canvas.width = window.innerWidth;
+        height = canvas.height = window.innerHeight;
+      });
+
+      const particles = Array.from({ length: 42 }, () => ({
+        x: Math.random() * width,
+        y: Math.random() * height,
+        r: Math.random() * 1.8 + 0.6,
+        vy: -(Math.random() * 0.35 + 0.12),
+        vx: (Math.random() - 0.5) * 0.25,
+        alpha: Math.random() * 0.6 + 0.2
+      }));
+
+      function animate() {
+        ctx.clearRect(0, 0, width, height);
+        for (const p of particles) {
+          p.y += p.vy;
+          p.x += p.vx;
+          if (p.y < -10) p.y = height + 10;
+          if (p.x < -10) p.x = width + 10;
+          if (p.x > width + 10) p.x = -10;
+
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(249, 229, 184, ${p.alpha})`;
+          ctx.fill();
+        }
+        requestAnimationFrame(animate);
+      }
+      animate();
+    }
+
+    // 10. Scroll Reveal Observer
+    function triggerScrollReveal() {
+      const blocks = document.querySelectorAll('.reveal-block');
+      const obs = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              obs.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.1 }
+      );
+      blocks.forEach((b) => obs.observe(b));
+    }
+
+    // Bootstrap Application on Load
+    window.addEventListener('DOMContentLoaded', () => {
+      lucide.createIcons();
+      renderAllContent();
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+      initArchCardTilt();
+      setupScratchListeners();
+      initGoldDustParticles();
+    });
+  </script>
+</body>
+</html>
